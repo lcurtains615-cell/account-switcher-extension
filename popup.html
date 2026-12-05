@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>账号切换器</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <div class="title">多账号切换器</div>
+    <div class="domain" id="domainDisplay">正在检测...</div>
+  </div>
+
+  <div class="content" id="mainContent">
+    <!-- 账号卡片由 popup.js 根据存储数据动态渲染 -->
+  </div>
+
+  <div style="margin: 0 0 4px;">
+    <button id="btnAddAccount" class="btn" title="添加一个新账号槽位" style="width:100%; background-color:#eff6ff; color:#2563eb; border:1px dashed #93c5fd; font-weight:600;">➕ 添加账号</button>
+  </div>
+
+  <div class="footer-tip">
+    🛡️ 防误触保护：已存账号默认锁定 🔒，禁止直接覆盖。需手动点击解锁 🔓 后方可更新或删除。
+  </div>
+
+  <div id="notice" class="notice"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
